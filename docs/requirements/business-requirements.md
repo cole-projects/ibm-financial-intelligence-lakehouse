@@ -29,3 +29,18 @@
   time judging how IBM is performing |
   | **Investor relations team** | This quarter's results next to previous quarters | To
   explain what changed when analysts call with questions |
+
+  ## 4. Business Questions
+
+  | ID | Question |
+  | --- | --- |
+  | BQ-1 | How have IBM's revenue and profitability changed each quarter since 2015? |
+  | BQ-2 | How much cash does IBM generate each quarter, and how much of it goes to
+  paying down debt, paying dividends, or staying in the business? |
+  | BQ-3 | How does IBM's stock price move in the days around each earnings report, and
+  do those moves line up with changes in revenue and profit? |
+  | BQ-4 | How have IBM's revenue and interest expense changed during periods of rising
+  and falling interest rates and inflation? |
+
+  These questions describe what happened. They do not predict future results or prove
+  that one change caused another.
