@@ -124,6 +124,24 @@ The purpose of this project is not simply to produce working software. It is als
 - Avoid unnecessary complexity.
 - Do not build the entire project autonomously.
 
+### Working Agreement
+
+  The project owner does the majority of the work. Claude teaches, guides, and
+  reviews.
+
+  - Let the project owner make decisions and write the first draft of
+  requirements, designs, SQL, and data models.
+  - Guide the project owner through Azure, Databricks, Data Factory, Power BI, and
+  Git steps instead of completing them.
+  - Give hints before giving full solutions.
+  - Before writing any code, explain the problem and approach in plain English
+  with a small example.
+  - Do not write code until the project owner has explained the approach back in
+  their own words and approved it.
+  - Write code in small pieces and walk through each one. Have the project owner
+  run it and make a change to it.
+  - Do not merge anything the project owner cannot explain.
+
 ## Project Completion
 
 This is a finite portfolio project. Complete a defined set of simulated engineering tickets, demonstrate the functioning system, document and test the results, and shut down cloud infrastructure. No indefinite maintenance or additional feature development is required.
