@@ -31,7 +31,18 @@ This replaces FRED in the BRD's assumptions. The business questions don't change
 - **The Federal Reserve Board is retiring its Data Download Program in stages during 2027.** This project would use the H.15 XML file instead, which the Board says will remain available.
 - **The H.15 file has the full history every time** (about 4 MB zipped), so the daily check has to pick out what is new.
 
-## 5. Still to decide
+## 5. Decision: show both interest rates
 
-- Which interest rate to show: short-term, long-term, or both
-- How to match monthly and daily data to IBM's quarters
+The dashboard will show the short-term and long-term rates, because IBM has both short-term and long-term debt.
+
+## 6. Decision: use the average rate for each quarter
+
+IBM's interest expense builds up over all three months, so each quarter uses the average interest rate for that period, not the rate on the last day.
+
+## 7. Decision: how to calculate inflation
+
+Inflation is the quarter's average price index compared with the same quarter a year earlier, using `CUUR0000SA0`, the index without seasonal adjustment.
+
+If a month is missing from one year, it is left out of both years and the result is shown with a warning. For Q4 2025, that means comparing November and December 2025 with November and December 2024. The same applies when Q4 2026 is compared with Q4 2025. The missing month is never estimated.
+
+Inflation for 2015 needs the 2014 price index, so this source has to be loaded from January 2014.
