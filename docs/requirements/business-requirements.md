@@ -77,7 +77,7 @@ Revenue growth starts in 2016, because 2015 is the first year of data and has no
 
 | ID | Requirement | Supports |
 | --- | --- | --- |
-| REQ-1 | Check for new data every day at 6 AM | All |
+| REQ-1 | Check for new data every day at 6 AM Eastern | All |
 | REQ-2 | Load only new or changed data, without creating duplicates | All |
 | REQ-3 | Keep every reported version of a number, and show the latest by default | BQ-1, BQ-2, BQ-4 |
 | REQ-4 | Use the originally reported numbers when analyzing stock moves around earnings | BQ-3 |
@@ -88,3 +88,46 @@ Revenue growth starts in 2016, because 2015 is the first year of data and has no
 | REQ-9 | Let users filter results by year and quarter | BQ-1, BQ-2, BQ-4 |
 | REQ-10 | Show IBM's stock price for the 5 trading days before and after each earnings announcement | BQ-3 |
 | REQ-11 | Trace every financial number back to the filing it came from | All |
+
+## 8. Assumptions, Constraints, and Risks
+
+**Assumptions**
+
+- SEC and FRED data stay free and publicly available
+- IBM's filings since 2015 contain the numbers needed for the KPIs
+
+**Constraints**
+
+- Total cloud spending stays under $300, to be confirmed with a cost estimate before anything is created
+- The project is finished by January 28, 2027
+- One person works on it for about 56 hours per week
+- All scheduled times use US Eastern time
+- Only public data is used
+
+**Risks**
+
+| ID | Risk | Plan |
+| --- | --- | --- |
+| RISK-1 | Free stock prices may not go back to 2015 | Look for another free source. If there isn't one, leave the missing years blank and state when the data starts |
+| RISK-2 | Older quarterly data may be incomplete or inconsistent | Fall back to quarterly from 2025 and yearly before that |
+| RISK-3 | A source's terms may not allow its data to be republished | Keep the data out of the public repository and report |
+| RISK-4 | Cloud costs may be higher than expected | Set budget alerts, use small resources, and shut them down when not in use |
+| RISK-5 | The project may take longer than planned | Drop the nice-to-have items first |
+
+## 9. Success Criteria
+
+The project is complete when SC-1 through SC-5 are true:
+
+| ID | Success criterion | Proves |
+| --- | --- | --- |
+| SC-1 | All quarters pass the automatic data checks. For 8 quarters, including a Q4 and a corrected quarter, the project owner confirms by hand that revenue, net profit, operating cash flow, and total debt match IBM's SEC filings | The numbers are right |
+| SC-2 | The daily check runs 5 days in a row without manual help | It works on its own |
+| SC-3 | Loading the same filing twice creates no duplicates, and the pipeline recovers from a simulated failure | It handles problems |
+| SC-4 | The dashboard answers BQ-1 through BQ-4 | It does its job |
+| SC-5 | All paid cloud resources and subscriptions are deleted or canceled, and the ongoing cost is confirmed to be $0 per month | It is really finished |
+
+If the AI chat is built, it must also meet this criterion:
+
+| ID | Success criterion | Proves |
+| --- | --- | --- |
+| SC-6 | The AI chat correctly answers at least four test questions, one each about revenue, net profit, operating cash flow, and total debt, using the numbers confirmed in SC-1. It says so when the data does not contain the answer | Its answers can be trusted |
