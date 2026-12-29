@@ -4,7 +4,7 @@ Persistent project context and development instructions.
 
 ## Current Status
 
-- **Current stage:** Project setup. Stage 1 (Business Requirements Document) has not started.
+- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) has not started.
 - **Do not begin any stage of the Development Workflow without explicit authorization.**
 - Update this section when a stage is approved or completed.
 
@@ -50,8 +50,9 @@ The optional AI assistant should consume curated Gold-layer data and relevant fi
 ## Historical Simulation and Incremental Loading
 
 - Begin with a 2015 historical baseline.
-- Cumulatively replay annual financial reporting through 2025.
-- Transition to quarterly or filing-level reporting beginning in 2026.
+- Cumulatively replay history one year at a time through 2025, including each year's quarterly and annual filings.
+- Process filings individually as they are published beginning in 2026.
+- Treat quarterly data from 2025 onward as required and quarterly data from 2015 through 2024 as the goal, pending source investigation.
 - Respect actual publication dates to prevent future-data leakage.
 - Implement incremental loading using filing identifiers, watermarks, and Delta Lake merges.
 - Demonstrate idempotency, amended filing handling, and failure recovery.
@@ -123,6 +124,24 @@ The purpose of this project is not simply to produce working software. It is als
 - Allow the project owner to review major decisions before proceeding.
 - Avoid unnecessary complexity.
 - Do not build the entire project autonomously.
+
+### Working Agreement
+
+  The project owner does the majority of the work. Claude teaches, guides, and
+  reviews.
+
+  - Let the project owner make decisions and write the first draft of
+  requirements, designs, SQL, and data models.
+  - Guide the project owner through Azure, Databricks, Data Factory, Power BI, and
+  Git steps instead of completing them.
+  - Give hints before giving full solutions.
+  - Before writing any code, explain the problem and approach in plain English
+  with a small example.
+  - Do not write code until the project owner has explained the approach back in
+  their own words and approved it.
+  - Write code in small pieces and walk through each one. Have the project owner
+  run it and make a change to it.
+  - Do not merge anything the project owner cannot explain.
 
 ## Project Completion
 

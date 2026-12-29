@@ -6,7 +6,7 @@ End-to-end financial data engineering platform using Azure, Databricks, PySpark,
 
 ## Status
 
-**Project setup.** No pipeline, infrastructure, or reports have been built yet. The description above is the project's goal.
+**Requirements complete.** The [Business Requirements Document](docs/requirements/business-requirements.md) defines the users, business questions, KPIs, scope, and success criteria. Data source investigation is next. No pipeline, infrastructure, or reports have been built yet. The description above is the project's goal.
 
 ## Repository Structure
 
@@ -14,7 +14,7 @@ Folders are added when the stage that needs them begins.
 
 | Path | Purpose | Status |
 | --- | --- | --- |
-| `docs/requirements/` | Business Requirements Document | Folder created |
+| `docs/requirements/` | Business Requirements Document | Complete |
 | `docs/data-sources/` | Source availability, coverage, and licensing findings | Folder created |
 | `docs/architecture/` | Architecture diagrams and ERD | Folder created |
 | `docs/decisions/` | Records of significant technical decisions | Folder created |
