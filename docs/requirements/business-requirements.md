@@ -1,5 +1,7 @@
 # Business Requirements Document
 
+> This is an independent educational project. It is not affiliated with or commissioned by IBM.
+
 **Status:** Draft
 
 ## 1. Problem Statement
@@ -10,7 +12,7 @@ An analyst following IBM has to find financial reports from many different years
 
 Build a financial intelligence dashboard that brings together IBM's financial reports and stock prices with economic indicators, so that an analyst can analyze IBM's performance since 2015 more quickly and efficiently.
 
-**Stretch goal:** Let the analyst ask questions about the same data through an AI chat.
+**Nice to have:** Let the analyst ask questions about the same data through an AI chat.
 
 ## 3. Users
 
@@ -42,5 +44,31 @@ These questions describe what happened. They do not predict future results or pr
 | KPI-6 | Total debt | Short-term debt + long-term debt | BQ-2 |
 | KPI-7 | Stock move around earnings | (First close after the announcement − last close before it) ÷ last close before it | BQ-3 |
 | KPI-8 | Interest expense | As reported by IBM | BQ-4 |
+| KPI-9 | Net debt repaid | Debt paid off − new debt borrowed | BQ-2 |
 
 Revenue growth starts in 2016, because 2015 is the first year of data and has no earlier year to compare with. Interest rates and inflation are shown alongside these KPIs as context.
+
+## 6. Scope
+
+**In scope** (the project isn't finished without these)
+
+- Quarterly financial results from 2015 onward, using annual reports to calculate Q4
+- Earnings announcement dates from 2015 onward
+- Daily stock prices, plus interest rates and inflation, from 2015 onward
+- An automatic daily check for new data while the project is running
+- Checks that catch missing, duplicate, or incorrect data
+- A Power BI dashboard that answers BQ-1 through BQ-4
+
+**Nice to have** (added if data and time allow)
+
+- Revenue by business segment
+- Comparison of IBM's stock with the S&P 500
+- AI chat
+
+**Out of scope** (not being built)
+
+- Competitor comparisons
+- Stock price predictions
+- Buy or sell advice
+- Live stock prices
+- Ongoing operation after the project is complete
