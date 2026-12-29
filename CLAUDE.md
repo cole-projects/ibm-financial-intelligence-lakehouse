@@ -4,7 +4,7 @@ Persistent project context and development instructions.
 
 ## Current Status
 
-- **Current stage:** Project setup. Stage 1 (Business Requirements Document) has not started.
+- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) has not started.
 - **Do not begin any stage of the Development Workflow without explicit authorization.**
 - Update this section when a stage is approved or completed.
 

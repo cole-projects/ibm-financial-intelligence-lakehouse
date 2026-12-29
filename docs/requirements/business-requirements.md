@@ -2,7 +2,7 @@
 
 > This is an independent educational project. It is not affiliated with or commissioned by IBM.
 
-**Status:** Draft
+**Status:** Version 1.0
 
 ## 1. Problem Statement
 
@@ -28,7 +28,7 @@ Build a financial intelligence dashboard that brings together IBM's financial re
 | BQ-1 | How have IBM's revenue and profitability changed each quarter since 2015? |
 | BQ-2 | How much cash does IBM generate each quarter, and how much of it goes to paying down debt, paying dividends, or staying in the business? |
 | BQ-3 | How does IBM's stock price move in the days around each earnings report, and do those moves line up with changes in revenue and profit? |
-| BQ-4 | How have IBM's revenue and interest expense changed during periods of rising and falling interest rates and inflation? |
+| BQ-4 | How have IBM's revenue and interest expense (the cost of its borrowing) changed during periods of rising and falling interest rates and inflation? |
 
 These questions describe what happened. They do not predict future results or prove that one change caused another.
 
@@ -121,7 +121,7 @@ The project is complete when SC-1 through SC-5 are true:
 | ID | Success criterion | Proves |
 | --- | --- | --- |
 | SC-1 | All quarters pass the automatic data checks. For 8 quarters, including a Q4 and a corrected quarter, the project owner confirms by hand that revenue, net profit, operating cash flow, and total debt match IBM's SEC filings | The numbers are right |
-| SC-2 | The daily check runs 5 days in a row without manual help | It works on its own |
+| SC-2 | The scheduled 6 AM check runs 5 days in a row without manual help, including days with no new filings | It works on its own |
 | SC-3 | Loading the same filing twice creates no duplicates, and the pipeline recovers from a simulated failure | It handles problems |
 | SC-4 | The dashboard answers BQ-1 through BQ-4 | It does its job |
 | SC-5 | All paid cloud resources and subscriptions are deleted or canceled, and the ongoing cost is confirmed to be $0 per month | It is really finished |
