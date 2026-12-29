@@ -10,3 +10,12 @@
   financial reports in one, stock prices in another, and economic data in a third.
   As a result, they spend a lot of time gathering data that could be spent on
   insights and decisions.
+
+  ## 2. Project Objective
+
+  Build a financial intelligence dashboard that brings together IBM's financial
+  reports and stock prices with economic indicators, so that an analyst can
+  analyze IBM's performance since 2015 more quickly and efficiently.
+
+  **Stretch goal:** Let the analyst ask questions about the same data through an
+  AI chat.
