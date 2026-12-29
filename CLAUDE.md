@@ -80,6 +80,10 @@ Do not implement future stages without explicit authorization.
 - Prioritize readable, modular, maintainable code.
 - Explain important architectural decisions and technical trade-offs.
 - Use Git branches, descriptive commits, GitHub Issues, and pull requests where appropriate.
+- End the body of every commit message with this statement, before any trailers such as `Co-Authored-By`:
+
+  > Built with Claude Code as a development assistant. Project direction, design decisions, and review by John Cole Wannemacher.
+
 - Implement validation, automated tests, logging, and error handling.
 - Document assumptions, data limitations, and measured results.
 - Preserve original source data.
