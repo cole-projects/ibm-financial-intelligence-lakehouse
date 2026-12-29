@@ -84,6 +84,7 @@ Do not implement future stages without explicit authorization.
 
   > Built with Claude Code as a development assistant. Project direction, design decisions, and review by John Cole Wannemacher.
 
+- Write every pull request description using `.github/pull_request_template.md`, including its closing statement, even when opening the pull request from the command line.
 - Implement validation, automated tests, logging, and error handling.
 - Document assumptions, data limitations, and measured results.
 - Preserve original source data.
