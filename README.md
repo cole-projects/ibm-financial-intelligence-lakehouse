@@ -4,6 +4,10 @@ End-to-end financial data engineering platform using Azure, Databricks, PySpark,
 
 > This is an independent educational portfolio project. It is not affiliated with or commissioned by IBM.
 
+## What I Learned
+
+**[Read my project learnings](docs/project-learnings.md)**: the problems I ran into while building this project, the decisions I made, and what each one taught me.
+
 ## Status
 
 **Requirements complete.** The [Business Requirements Document](docs/requirements/business-requirements.md) defines the users, business questions, KPIs, scope, and success criteria. Data source investigation is next. No pipeline, infrastructure, or reports have been built yet. The description above is the project's goal.
