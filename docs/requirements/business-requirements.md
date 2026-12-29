@@ -19,3 +19,13 @@
 
   **Stretch goal:** Let the analyst ask questions about the same data through an
   AI chat.
+
+  ## 3. Users
+
+  | User | What they need | Why |
+  | --- | --- | --- |
+  | **Investment analyst** (main user) | IBM's financial results, stock price, and
+  economic data in one place, since 2015 | To spend less time gathering data and more
+  time judging how IBM is performing |
+  | **Investor relations team** | This quarter's results next to previous quarters | To
+  explain what changed when analysts call with questions |
