@@ -72,3 +72,19 @@ Revenue growth starts in 2016, because 2015 is the first year of data and has no
 - Buy or sell advice
 - Live stock prices
 - Ongoing operation after the project is complete
+
+## 7. Requirements
+
+| ID | Requirement | Supports |
+| --- | --- | --- |
+| REQ-1 | Check for new data every day at 6 AM | All |
+| REQ-2 | Load only new or changed data, without creating duplicates | All |
+| REQ-3 | Keep every reported version of a number, and show the latest by default | BQ-1, BQ-2, BQ-4 |
+| REQ-4 | Use the originally reported numbers when analyzing stock moves around earnings | BQ-3 |
+| REQ-5 | If a check fails, retry up to three times, then notify the project owner | All |
+| REQ-6 | If an update fails, keep showing the last good data with its "last updated" date | All |
+| REQ-7 | Show missing or unusual values with a warning | All |
+| REQ-8 | Hold back duplicate or invalid records until they are reviewed | All |
+| REQ-9 | Let users filter results by year and quarter | BQ-1, BQ-2, BQ-4 |
+| REQ-10 | Show IBM's stock price for the 5 trading days before and after each earnings announcement | BQ-3 |
+| REQ-11 | Trace every financial number back to the filing it came from | All |
