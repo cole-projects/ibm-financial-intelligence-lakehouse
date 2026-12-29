@@ -44,3 +44,22 @@
 
   These questions describe what happened. They do not predict future results or prove
   that one change caused another.
+
+  ## 5. KPIs
+
+  | ID | KPI | Formula | Answers |
+  | --- | --- | --- | --- |
+  | KPI-1 | Revenue growth | (This quarter − same quarter last year) ÷ same quarter last
+  year | BQ-1, BQ-3, BQ-4 |
+  | KPI-2 | Net profit margin | Net profit ÷ revenue | BQ-1, BQ-3 |
+  | KPI-3 | Earnings per share (EPS) | As reported by IBM | BQ-1 |
+  | KPI-4 | Free cash flow | Operating cash flow − capital expenditures | BQ-2 |
+  | KPI-5 | Dividend share of free cash flow | Dividends paid ÷ free cash flow | BQ-2 |
+  | KPI-6 | Total debt | Short-term debt + long-term debt | BQ-2 |
+  | KPI-7 | Stock move around earnings | (First close after the announcement − last
+  close before it) ÷ last close before it | BQ-3 |
+  | KPI-8 | Interest expense | As reported by IBM | BQ-4 |
+
+  Revenue growth starts in 2016, because 2015 is the first year of data and has no
+  earlier year to compare with. Interest rates and inflation are shown alongside these
+  KPIs as context.
