@@ -50,8 +50,9 @@ The optional AI assistant should consume curated Gold-layer data and relevant fi
 ## Historical Simulation and Incremental Loading
 
 - Begin with a 2015 historical baseline.
-- Cumulatively replay annual financial reporting through 2025.
-- Transition to quarterly or filing-level reporting beginning in 2026.
+- Cumulatively replay history one year at a time through 2025, including each year's quarterly and annual filings.
+- Process filings individually as they are published beginning in 2026.
+- Treat quarterly data from 2025 onward as required and quarterly data from 2015 through 2024 as the goal, pending source investigation.
 - Respect actual publication dates to prevent future-data leakage.
 - Implement incremental loading using filing identifiers, watermarks, and Delta Lake merges.
 - Demonstrate idempotency, amended filing handling, and failure recovery.
