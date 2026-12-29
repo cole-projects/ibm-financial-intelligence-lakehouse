@@ -31,7 +31,7 @@ This is an educational portfolio project and is not affiliated with or commissio
 
 - SEC EDGAR Company Facts and filing APIs
 - IBM investor relations and financial reports
-- FRED economic indicators
+- Bureau of Labor Statistics (inflation) and Federal Reserve Board (interest rates)
 - Alpha Vantage historical market data, subject to free-tier availability and licensing
 
 Validate source availability, coverage, access restrictions, and licensing before implementing integrations.
