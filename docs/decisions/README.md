@@ -25,3 +25,4 @@ Each record covers:
 | 10 | [Each earnings announcement stores its date and the quarter it is about](0010-each-announcement-stores-its-date-and-its-quarter.md) | Accepted |
 | 11 | [Dashboard charts show one point per quarter](0011-dashboard-charts-show-one-point-per-quarter.md) | Accepted |
 | 12 | [Every IBM number has a note showing where it came from](0012-every-ibm-number-has-a-note-showing-where-it-came-from.md) | Accepted |
+| 13 | [An Earnings window table lines up prices around each announcement](0013-an-earnings-window-table-lines-up-prices-around-each-announcement.md) | Accepted |
