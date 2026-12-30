@@ -24,3 +24,4 @@ Each record covers:
 | 9 | [Four columns together identify a reported number](0009-four-columns-together-identify-a-reported-number.md) | Accepted |
 | 10 | [Each earnings announcement stores its date and the quarter it is about](0010-each-announcement-stores-its-date-and-its-quarter.md) | Accepted |
 | 11 | [Dashboard charts show one point per quarter](0011-dashboard-charts-show-one-point-per-quarter.md) | Accepted |
+| 12 | [Every IBM number has a note showing where it came from](0012-every-ibm-number-has-a-note-showing-where-it-came-from.md) | Accepted |
