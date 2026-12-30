@@ -9,7 +9,7 @@ Power BI reads the Gold layer. The data comes at different speeds: IBM's results
 
 ## Decision
 
-Gold uses a star schema: separate tables for each kind of data, connected by a shared calendar.
+Gold has four fact tables (IBM results, economy, stock prices and earnings announcements) that share one dimension table, the calendar. This follows star schema design, and because several fact tables share a dimension, it's also called a galaxy schema.
 
 | Table | One row is | Used for |
 | --- | --- | --- |
