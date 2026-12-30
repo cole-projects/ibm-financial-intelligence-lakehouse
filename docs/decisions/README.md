@@ -18,3 +18,4 @@ Each record covers:
 | 3 | [Silver keeps every version of a number, and Gold shows the one the question needs](0003-silver-keeps-every-version-gold-shows-one.md) | Accepted |
 | 4 | [Each Silver row says where a number came from and what it covers](0004-each-silver-row-says-what-the-number-covers.md) | Accepted |
 | 5 | [Quarters are calculated in Silver, in their own table](0005-quarters-are-calculated-in-a-separate-silver-table.md) | Accepted |
+| 6 | [Gold uses separate tables connected by a shared calendar](0006-gold-uses-separate-tables-and-a-shared-calendar.md) | Accepted |
