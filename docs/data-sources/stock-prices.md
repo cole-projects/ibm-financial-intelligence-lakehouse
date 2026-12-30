@@ -1,43 +1,72 @@
 # Stock Price Findings
 
-**Status:** Draft, waiting for a reply from Alpha Vantage
+**Status:** Source chosen, one licensing question open (section 3)
 **Checked on:** December 29, 2026
 **Needed for:** BQ-3, KPI-7 and REQ-10 (how IBM's stock moves around earnings)
 
 ## 1. Can a free source support the project?
 
-Not by itself. No free source checked so far provides daily prices back to 2015 with terms that clearly fit this project.
+Yes, for private use. Alpaca's free plan covers 44 of the 47 earnings announcements since 2015. Its stock prices can't be shown publicly.
 
 ## 2. Sources checked
 
-| Source | Price history | Problem |
+| Source | Price history | Result |
 | --- | --- | --- |
-| Alpha Vantage, free | Latest 100 trading days | Doesn't go back to 2015. Limited to 25 requests a day |
-| Alpha Vantage, paid | Full history, from $49.99 a month | Costs money. Its terms don't clearly cover a public portfolio |
-| Tiingo, free | Not tested | Its terms don't allow storing the data or sharing it, so it was ruled out |
+| **Alpaca, free** | January 4, 2016 onward, tested | **First choice** |
+| **Alpha Vantage, paid** | Full history, from $49.99 a month | **Backup** |
+| Alpha Vantage, free | Latest 100 trading days | Covers only one earnings announcement |
+| Tiingo, free | Not tested | Terms don't allow storing or sharing the data |
+| IBM's website | Not tested | Terms don't allow automated downloads or copying |
+| Stock Analysis | Not tested | Terms don't allow automated downloads |
+| Pubmarks (GitHub) | Doesn't include IBM | No license shown |
+| Nasdaq | Page didn't load | Not checked |
+
+### Alpaca test results
+
+| Check | Result |
+| --- | --- |
+| First day with prices | January 4, 2016 |
+| Last day with prices | December 28, 2026 |
+| Trading days | 2,762 |
+| Unusual gaps | None |
+| Earnings dates with a price before and after | 44 of 47 |
+| Missing | Q1, Q2 and Q3 2015 |
+
+The three missing quarters are left blank, and the dashboard states when the stock data starts. This follows RISK-1 in the BRD.
+
+To repeat the test, add Alpaca keys to `.env`, then run `python3 investigation/find_earnings_dates.py` and `python3 investigation/check_stock_history.py`. The second script never prints or saves prices.
 
 ## 3. Licensing
 
-[Alpha Vantage's terms](https://www.alphavantage.co/terms_of_service/) allow personal, non-commercial use. They describe that as activities that are "private and individual in nature", and don't say whether charts in a public portfolio are allowed.
+**Alpaca:** the [Market Data agreement](https://alpaca.markets/disclosures) (updated October 19, 2026) allows personal, non-commercial use. It affects the project in four ways:
 
-An email was sent to Alpha Vantage asking about educational access to the full history and whether charts can be shown publicly. No reply yet as of December 29, 2026.
+- **No public prices or stock charts.** Showing them to others counts as redistribution. This includes the repository, screenshots, demo videos and a shared Power BI file.
+- **Findings may be shareable** if they don't contain prices and can't be used to work them out.
+- **Prices must be deleted** within 5 business days after the agreement ends. The offline Power BI report can't keep them after that.
+- **No sharing prices with AI tools** that may keep or train on them. The optional AI chat has to leave them out.
 
-Until they answer:
+**Still to confirm:** the agreement says market data that comes with a brokerage account falls under different terms. Which one covers a free paper trading account hasn't been confirmed.
 
-- No stock prices or stock charts go in this repository or in public screenshots.
-- Paying doesn't settle the question, because it gives access to more data, not permission to publish it.
+**Alpha Vantage:** [its terms](https://www.alphavantage.co/terms_of_service/) allow personal, non-commercial use and don't say whether public charts are allowed. An email asking about this was sent, with no reply yet as of December 29, 2026.
 
-## 4. What happens without the full history
+## 4. Decision
 
-The latest 100 trading days reach back to about August 2026. That covers only one earnings announcement, on October 21, 2026, out of 47. BQ-3 could not be answered with one example.
-
-## 5. Decision
-
-1. Look for another free source first.
-2. If there isn't one and Alpha Vantage hasn't given access by January 2, 2027, pay for one month, load the history once, and cancel. The purchase needs final approval at that time.
-
-Work on the other sources continues in the meantime. To make that possible:
+Use Alpaca, because it is free and covers nearly every earnings announcement. Alpha Vantage is the backup, and paying for it needs approval first. If Alpha Vantage allows public charts, compare the two again.
 
 - Stock prices are loaded separately, so nothing else depends on them except BQ-3.
 - Every source is converted to the same simple layout in the Silver layer (date, closing price, source), so switching providers doesn't change the Gold layer or the dashboard.
 - The stock source has to be in place before the five scheduled runs start on January 6, because changing the pipeline during those runs restarts the count.
+
+## 5. Showing the stock page publicly
+
+Unless a provider gives written permission to show real prices, there are two versions of the stock page:
+
+| Version | Prices | Who sees it |
+| --- | --- | --- |
+| Private | Real prices from Alpaca | Project owner only |
+| Demo | Made-up sample prices | Anyone, including in the repository and demo video |
+
+- The demo page is clearly labeled: "Sample data. Real prices can't be shown under the provider's license."
+- Sample prices use the same layout as real ones (date, closing price, source), with the source set to "sample", so the two can't be confused.
+- Results from sample prices are never presented as IBM's real stock moves.
+- The rest of the dashboard uses real IBM, inflation and interest rate data.
