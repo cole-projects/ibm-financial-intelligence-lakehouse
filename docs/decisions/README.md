@@ -20,3 +20,4 @@ Each record covers:
 | 5 | [Quarters are calculated in Silver, in their own table](0005-quarters-are-calculated-in-a-separate-silver-table.md) | Accepted |
 | 6 | [Gold uses separate tables connected by a shared calendar](0006-gold-uses-separate-tables-and-a-shared-calendar.md) | Accepted |
 | 7 | [Each part of the dashboard updates when its data arrives](0007-each-part-of-the-dashboard-updates-when-its-data-arrives.md) | Accepted |
+| 8 | [Each layer records the last file it finished](0008-each-layer-records-the-last-file-it-finished.md) | Accepted |
