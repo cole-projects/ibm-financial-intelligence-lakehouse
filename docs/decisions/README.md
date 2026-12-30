@@ -19,3 +19,4 @@ Each record covers:
 | 4 | [Each Silver row says where a number came from and what it covers](0004-each-silver-row-says-what-the-number-covers.md) | Accepted |
 | 5 | [Quarters are calculated in Silver, in their own table](0005-quarters-are-calculated-in-a-separate-silver-table.md) | Accepted |
 | 6 | [Gold uses separate tables connected by a shared calendar](0006-gold-uses-separate-tables-and-a-shared-calendar.md) | Accepted |
+| 7 | [Each part of the dashboard updates when its data arrives](0007-each-part-of-the-dashboard-updates-when-its-data-arrives.md) | Accepted |
