@@ -45,7 +45,7 @@ To repeat the test, add Alpaca keys to `.env`, then run `python3 investigation/f
 - **Prices must be deleted** within 5 business days after the agreement ends. The offline Power BI report can't keep them after that.
 - **No sharing prices with AI tools** that may keep or train on them. The optional AI chat has to leave them out.
 
-**Still to confirm:** the agreement says market data that comes with a brokerage account falls under different terms. Which one covers a free paper trading account hasn't been confirmed.
+**Still to confirm:** the agreement says market data that comes with a brokerage account falls under different terms. Which one covers a free paper trading account hasn't been confirmed. Alpaca support was asked on December 29, 2026, along with whether price charts or percentage changes can be shown publicly. No reply yet.
 
 **Alpha Vantage:** [its terms](https://www.alphavantage.co/terms_of_service/) allow personal, non-commercial use and don't say whether public charts are allowed. An email asking about this was sent, with no reply yet as of December 29, 2026.
 

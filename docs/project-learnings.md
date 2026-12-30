@@ -56,12 +56,18 @@ What I learned while building this project, stage by stage. Claude Code was used
 
 ### 9. Check limits and licensing before building
 
-**What happened:** Alpha Vantage's free plan only returns the latest 100 trading days, and Tiingo's free plan doesn't allow its data to be stored. Both problems were found before any pipeline was built. I emailed Alpha Vantage to ask about educational access to the full price history and whether charts made from its data can be shown publicly. As of December 29, 2026, I'm waiting for a reply.
+**What happened:** I planned to use stock prices from Alpha Vantage, but its free plan only returns the latest 100 trading days. Alpaca's free plan goes back to 2016, but its license doesn't allow me to share the prices publicly, and this project is in a public repository. Both problems were found before any pipeline was built. I contacted both companies, explained how I want to use the data, and asked what is allowed. As of December 29, 2026, I'm waiting for their replies.
 
-**What I learned:** If I had built the stock price part before checking whether IBM's daily prices back to 2015 were accessible, I might have had to rebuild it or leave it out. Investigating the data first gives me the freedom to keep that part or switch to something else without wasting time. Even if the data downloads fine, I still need to check whether its license lets me show it in a public repository.
+**What I learned:** If I had built the stock price part first, I might have had to rebuild it or leave it out. Investigating first gives me the freedom to keep that part or switch to something else without wasting time. Even if the data downloads fine, I still need to check whether its license lets me show it in a public repository. If both companies say no, that part of the project still works: I'd use labeled sample prices in the public demo, and the rest of the metrics would stay real. Next time, I'd check the licensing requirements before picking a data source.
 
 ### 10. A lakehouse was a choice, not the only option
 
 **What happened:** The data is small enough for a regular database or warehouse. A lakehouse was planned to keep the original files and to practice an architecture used for much larger data.
 
 **What I learned:** A data warehouse would suit a project this size, but a lakehouse gives me a feel for working with the data engineering standards large companies use for large datasets. It also keeps the raw files in the Bronze layer. If a calculation turns out to be wrong, I can go back to those files and recalculate it. It's like keeping the ingredients so I can bake the cake again.
+
+### 11. The time of the news matters, not just the date
+
+**What happened:** To measure how IBM's stock reacts to earnings, the pipeline has to compare the last closing price before the news with the first one after it. IBM's main earnings reports since 2015 came out after the market closed, but two early announcements, in October 2020 and July 2026, came out before it opened.
+
+**What I learned:** Earnings can be filed before the market opens, during the day, or after it closes. If the pipeline ignored the time and always compared the announcement day with the next trading day, it would assume the next day's move was the market's reaction. When the news comes out before the open, investors have already reacted by that day's close, so the analyst would see the wrong move.
