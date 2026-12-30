@@ -22,3 +22,4 @@ Each record covers:
 | 7 | [Each part of the dashboard updates when its data arrives](0007-each-part-of-the-dashboard-updates-when-its-data-arrives.md) | Accepted |
 | 8 | [Each layer records the last file it finished](0008-each-layer-records-the-last-file-it-finished.md) | Accepted |
 | 9 | [Four columns together identify a reported number](0009-four-columns-together-identify-a-reported-number.md) | Accepted |
+| 10 | [Each earnings announcement stores its date and the quarter it is about](0010-each-announcement-stores-its-date-and-its-quarter.md) | Accepted |
