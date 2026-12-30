@@ -4,7 +4,7 @@ Persistent project context and development instructions.
 
 ## Current Status
 
-- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) has not started.
+- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) is complete. See `docs/data-sources/README.md`. Stage 3 (technical architecture and ERD) has not started.
 - **Do not begin any stage of the Development Workflow without explicit authorization.**
 - Update this section when a stage is approved or completed.
 
@@ -31,8 +31,8 @@ This is an educational portfolio project and is not affiliated with or commissio
 
 - SEC EDGAR Company Facts and filing APIs
 - IBM investor relations and financial reports
-- FRED economic indicators
-- Alpha Vantage historical market data, subject to free-tier availability and licensing
+- Bureau of Labor Statistics (inflation) and Federal Reserve Board (interest rates)
+- Alpaca historical stock prices (free plan, from 2016, private use only), with Alpha Vantage as the backup
 
 Validate source availability, coverage, access restrictions, and licensing before implementing integrations.
 
