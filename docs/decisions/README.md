@@ -9,4 +9,12 @@ Each record covers:
 - **Alternatives:** what else was considered, and why it was not chosen
 - **Consequences:** the trade-offs accepted
 
-**Status:** No decisions recorded yet.
+## Decisions
+
+| # | Decision | Status |
+| --- | --- | --- |
+| 1 | [Databricks downloads the data, and Data Factory runs the schedule](0001-databricks-downloads-data-factory-schedules.md) | Accepted |
+| 2 | [Bronze saves a file only when it changed, and logs every check](0002-bronze-saves-changed-files-and-logs-every-check.md) | Accepted |
+| 3 | [Silver keeps every version of a number, and Gold shows the one the question needs](0003-silver-keeps-every-version-gold-shows-one.md) | Accepted |
+| 4 | [Each Silver row says where a number came from and what it covers](0004-each-silver-row-says-what-the-number-covers.md) | Accepted |
+| 5 | [Quarters are calculated in Silver, in their own table](0005-quarters-are-calculated-in-a-separate-silver-table.md) | Accepted |

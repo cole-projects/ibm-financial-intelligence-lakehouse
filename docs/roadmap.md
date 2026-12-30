@@ -1,6 +1,6 @@
 # Project Roadmap
 
-The official deadline is **January 28, 2027**, as set in the [Business Requirements Document](requirements/business-requirements.md). The dates below are internal targets for finishing early, around **January 11, 2027**. The time after that is a buffer for problems, extra testing, or optional features.
+The official deadline is **January 28, 2027**, as set in the [Business Requirements Document](requirements/business-requirements.md). The dates below are internal targets for finishing everything except the shutdown by **January 11, 2027**. The pipeline then keeps running so it can pick up IBM's next earnings announcement, expected in late January. The time in between is also a buffer for problems.
 
 ## Schedule
 
@@ -19,13 +19,17 @@ The official deadline is **January 28, 2027**, as set in the [Business Requireme
 | Fri, Jan 8 | 8: Dashboard (scheduled run 3) | BQ-4, filters, and warnings are done |
 | Sat, Jan 9 | 9: Testing (scheduled run 4) | 8 quarters are checked by hand, and the failure and duplicate tests pass |
 | Sun, Jan 10 | 10: Documentation and demo (scheduled run 5) | The demo is recorded, and everything needed is exported |
-| Mon, Jan 11 | 10: Teardown | All paid resources are deleted, and the final pull request is merged |
-| Jan 12 to 14 | Cost confirmation | The ongoing cost is confirmed to be $0 per month |
+| Mon, Jan 11 | 10: Finish everything except the shutdown | SC-1 through SC-4 are met, and the documentation is merged |
+| Late January (date to be confirmed) | 9: Live earnings check | The pipeline picks up IBM's announcement and the first close after it, the dashboard shows both correctly, and the project owner verifies them by hand |
+| After the live check | 10: Teardown | Evidence is saved, and all paid resources are deleted |
+| Within 3 days of teardown | Cost confirmation | The ongoing cost is confirmed to be $0 per month |
 
 ## Rules
 
 - The scheduled pipeline is not changed during the five daily runs. If it needs manual help, the count restarts. Failure tests run on a separate copy.
 - Each part is understood and explained by the project owner before it is merged. If that takes longer, the date moves.
+- The live earnings check is a bonus, not a requirement. If IBM announces too late to shut down by January 28, the project owner decides whether to move the deadline or shut down without it.
+- The January announcement provides the earnings date and stock move. Full Q4 results come with IBM's annual report, usually in late February, after the shutdown.
 - Business segments, the S&P 500 comparison, and the AI chat wait until SC-1 through SC-4 are met.
 
 ## Checkpoints
