@@ -8,8 +8,8 @@ The official deadline is **January 28, 2027**, as set in the [Business Requireme
 | --- | --- | --- |
 | Tue, Dec 29 | 2: SEC and stock price sources | IBM's SEC data has been reviewed, and it is known whether free stock prices go back to 2015. Azure account eligibility and Power BI options are checked |
 | Wed, Dec 30 | 2: FRED, earnings dates, Q4 EPS, licensing | Findings are written up and merged |
-| Thu, Dec 31 | 3: Architecture, table design, cost estimate | The design and cost estimate are drafted. If the estimate is approved, the Azure account is opened and its compute limits are checked |
-| Fri, Jan 1 | 3 and 4: Design approval, Azure setup | Budget alerts are on, and storage, Databricks, and Data Factory work |
+| Thu, Dec 31 | 3: Architecture, table design, cost estimate | The design and cost estimate are done and merged |
+| Fri, Jan 1 | 3 and 4: Design approval, Azure setup | The Azure account is opened and its compute limits are checked. Budget alerts are on, and storage, Databricks, and Data Factory work |
 | Sat, Jan 2 | 5: SEC ingestion (Bronze) | One quarter's revenue matches the filing by hand |
 | Sun, Jan 3 | 5 and 6: Other sources, start of cleaning (Silver) | All sources are saved, and one quarter is fully cleaned |
 | Mon, Jan 4 | 6: History replay, KPIs (Gold) | All available quarters pass the automatic checks |
