@@ -10,7 +10,7 @@ End-to-end financial data engineering platform using Azure, Databricks, PySpark,
 
 ## Status
 
-**Requirements and data source investigation complete.** The [Business Requirements Document](docs/requirements/business-requirements.md) defines the users, business questions, KPIs, scope, and success criteria. The [data source findings](docs/data-sources/README.md) record where each number comes from, what is missing, and what the licenses allow. Technical architecture is next. No pipeline, infrastructure, or reports have been built yet. The description above is the project's goal.
+**Requirements, data source investigation, and architecture design complete.** The [Business Requirements Document](docs/requirements/business-requirements.md) defines the users, business questions, KPIs, scope, and success criteria. The [data source findings](docs/data-sources/README.md) record where each number comes from, what is missing, and what the licenses allow. The [architecture overview](docs/architecture/overview.md) shows how the data will move through the system, and the [decision records](docs/decisions/README.md) explain why it was designed that way. Azure setup is next. No pipeline, infrastructure, or reports have been built yet. The description above is the project's goal.
 
 ## Repository Structure
 
@@ -21,8 +21,8 @@ Folders are added when the stage that needs them begins.
 | `docs/requirements/` | Business Requirements Document | Complete |
 | `docs/data-sources/` | Source availability, coverage, and licensing findings | Complete |
 | `investigation/` | Research scripts used to check the data sources | Complete |
-| `docs/architecture/` | Architecture diagrams and ERD | Folder created |
-| `docs/decisions/` | Records of significant technical decisions | Folder created |
+| `docs/architecture/` | Architecture overview, ERD, and cost estimate | Complete |
+| `docs/decisions/` | Records of significant technical decisions | 13 recorded |
 | `src/ibm_lakehouse/` | Reusable Python and PySpark logic, organized by medallion layer | Planned |
 | `notebooks/` | Thin Databricks entry points that call `src/` | Planned |
 | `sql/` | Table definitions and analytical queries | Planned |

@@ -4,7 +4,7 @@ Persistent project context and development instructions.
 
 ## Current Status
 
-- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) is complete. See `docs/data-sources/README.md`. Stage 3 (technical architecture and ERD) has not started.
+- **Current stage:** Stage 1 (Business Requirements Document) is complete. See `docs/requirements/business-requirements.md`. Stage 2 (data source investigation) is complete. See `docs/data-sources/README.md`. Stage 3 (technical architecture and ERD) is complete. See `docs/architecture/README.md` and `docs/decisions/README.md`. Stage 4 (infrastructure configuration) has not started.
 - **Do not begin any stage of the Development Workflow without explicit authorization.**
 - Update this section when a stage is approved or completed.
 
