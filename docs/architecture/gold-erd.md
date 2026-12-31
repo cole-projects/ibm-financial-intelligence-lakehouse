@@ -111,6 +111,64 @@ erDiagram
 - **Announcements connect by the quarter they are about.** Picking Q3 2026 shows the announcement made on October 21, 2026. The real date is stored in `announced_on`.
 - **Day 0 in Earnings window** is the last close before the news, and day +1 is the first close after it.
 
+## Relationships
+
+A relationship says how many rows in one table can match one row in the calendar.
+
+| Calendar to | Relationship | Why |
+| --- | --- | --- |
+| IBM results | One-to-one | Each quarter has one row holding all of its numbers |
+| Economy | One-to-one | Each quarter has one set of average rates and one inflation number |
+| Announcements | One-to-one | One announcement is kept per quarter, the first one after the quarter ends |
+| Stock prices | One-to-one | Each trading day has one closing price |
+| Number details | One-to-many | Every number in a quarter gets its own row, reported or calculated |
+| Earnings window | One-to-many | Each announcement has 11 trading days, and each day gets its own row |
+
+Most calendar days have no match in the quarterly tables, so the one-to-one lines are really "one to zero or one". In the diagram, `o|` means zero or one, and `o{` means zero or many.
+
+**One-to-one, Calendar to IBM results:**
+
+```
+CALENDAR                      IBM_RESULTS
+one row                       one row
+
+date: 2026-09-30 -----------> 2026-09-30 | all of Q3's numbers
+```
+
+**One-to-many, Calendar to Number details:**
+
+```
+CALENDAR                      NUMBER_DETAILS
+one row                       many rows
+
+                         +--> 2026-09-30 | Revenue             | Reported
+                         |
+date: 2026-09-30 --------+--> 2026-09-30 | Operating cash flow | Calculated
+                         |
+                         +--> 2026-09-30 | Interest expense    | Reported
+                         |
+                         +--> ...one row for every other number
+```
+
+**One-to-many, Calendar to Earnings window:**
+
+```
+CALENDAR                      EARNINGS_WINDOW
+one row                       11 rows
+
+                         +--> 2026-09-30 | Day -5 | Oct 14
+                         |
+date: 2026-09-30 --------+--> ...
+                         |
+                         +--> 2026-09-30 | Day  0 | Oct 21
+                         |
+                         +--> 2026-09-30 | Day +1 | Oct 22
+                         |
+                         +--> ...up to Day +5
+```
+
+In a one-to-many relationship, the same `quarter_end` date repeats in the second table. Each of those rows still belongs to only one calendar day.
+
 ## Notes
 
 - IBM results shows the latest numbers. Announcements shows them as IBM first reported them, because that is what investors knew that day. The two can differ on purpose.
