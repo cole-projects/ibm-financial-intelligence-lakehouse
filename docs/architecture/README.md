@@ -2,7 +2,8 @@
 
 Holds the technical architecture, diagrams, and entity relationship diagram (ERD).
 
-**Status:** In progress. The Gold layer ERD and cost estimate are done. The architecture overview is not done yet.
+**Status:** The design is complete. Nothing has been built yet.
 
+- [Architecture overview](overview.md)
 - [Gold layer ERD](gold-erd.md)
 - [Azure cost estimate](cost-estimate.md)
